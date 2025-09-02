@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Fortune Cookie</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #FFF8DC;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      color: #FF4500;
+    }
+    #fortune {
+      font-size: 1.5em;
+      margin: 20px;
+      color: #008080;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #FFB6C1;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    button:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>🍪 Your Fortune Cookie 🍪</h1>
+  <p id="fortune">Tap the button to get your fortune!</p>
+  <button onclick="showFortune()">Open Cookie</button>
+
+  <script>
+    const fortunes = [
+      "You will make a new friend today!",
+      "A surprise gift is coming your way!",
+      "Dance like nobody's watching!",
+      "Someone thinks you’re awesome!",
+      "Adventure awaits this weekend!",
+      "Smile, something good is about to happen!",
+      "A fun opportunity is heading your way!",
+      "Happiness is contagious — spread it today!",
+      "Your creativity will shine soon!",
+      "Expect laughter and joy in your near future!"
+    ];
